@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>上海蜀港机电设备有限公司 · 汽车涂胶设备整机及零部件</title>
+<meta name="description" content="上海蜀港机电设备有限公司，主营汽车涂胶（点胶）设备整机及全部零部件，并经营 TSK 品牌备件。">
+<!--
+  来源：D:\001——工作文件夹\001-1蜀港\010蜀港官网\index.html（妙搭线上版同源，仓库：projects\蜀港官网_妙搭）
+  内容依据：D:\AI 工作\CLAUDE.md 公司画像（上海蜀港机电设备有限公司；汽车涂胶设备整机及零部件；零件委外加工→回厂自行组装；TSK 品牌备件）
+  待填项：电话 / 微信二维码 —— 在页面里搜「待填写」「待补充」处替换
+  对外脱敏：不含合同金额、合同号、客户名称、个人手机号；不含年营收等内部数字
+  风格：蒂芙尼蓝主题（2026-12-25 由工业风改色）
+-->
+<style>
+  :root{
+    --bg:#e9faf8;
+    --bg-2:#ffffff;
+    --bg-3:#d5f2ef;
+    --line:rgba(13,90,92,.14);
+    --text:#0d3b3f;
+    --muted:#4b7c80;
+    --accent:#0abab5;
+    --accent-2:#078d8a;
+    --radius:16px;
+    --maxw:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;
+  }
+  ::selection{background:rgba(10,186,181,.28)}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* 背景：蒂芙尼蓝 + 柔光 + 淡网格 */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:-2;
+    background:
+      radial-gradient(900px 520px at 85% -10%, rgba(10,186,181,.26), transparent 62%),
+      radial-gradient(760px 520px at -10% 28%, rgba(129,216,208,.55), transparent 62%),
+      linear-gradient(180deg,#ecfbf9 0%, #d8f3f0 100%);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(13,90,92,.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(13,90,92,.055) 1px, transparent 1px);
+    background-size:56px 56px;
+    mask-image:linear-gradient(180deg, rgba(0,0,0,.85), rgba(0,0,0,.2) 55%, transparent);
+    -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.85), rgba(0,0,0,.2) 55%, transparent);
+  }
+
+  /* 顶部导航 */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    background:rgba(255,255,255,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid transparent;transition:border-color .25s ease, background .25s ease;
+  }
+  header.scrolled{border-bottom-color:var(--line);background:rgba(255,255,255,.92)}
+  .nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.5px}
+  .brand .mark{width:38px;height:38px;flex:0 0 auto}
+  .brand small{display:block;font-weight:400;font-size:11px;letter-spacing:.16em;color:var(--muted);line-height:1.2}
+  .brand b{font-size:18px;line-height:1.15}
+  .menu{display:flex;align-items:center;gap:6px}
+  .menu a{padding:8px 14px;border-radius:999px;font-size:14.5px;color:#2e6366;transition:.2s}
+  .menu a:hover,.menu a.active{color:#066f6d;background:rgba(10,186,181,.12)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 22px;border-radius:999px;font-weight:600;font-size:15px;
+    border:1px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .2s ease, background .2s;
+    white-space:nowrap;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{
+    background:linear-gradient(135deg,#12c7c1,var(--accent-2));color:#fff;
+    box-shadow:0 10px 28px -10px rgba(10,186,181,.65);
+  }
+  .btn-primary:hover{box-shadow:0 14px 32px -10px rgba(10,186,181,.8)}
+  .btn-ghost{border-color:rgba(13,90,92,.22);color:var(--text);background:rgba(255,255,255,.72)}
+  .btn-ghost:hover{background:#fff}
+  .nav .btn{padding:9px 18px;font-size:14px}
+  .burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.72);align-items:center;justify-content:center;cursor:pointer}
+  .burger span{display:block;width:18px;height:2px;background:var(--text);position:relative}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--text)}
+  .burger span::before{top:-6px}.burger span::after{top:6px}
+
+  /* 首屏 */
+  .hero{padding:150px 0 84px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.08em;color:#067a78;
+    border:1px solid rgba(10,186,181,.45);background:rgba(255,255,255,.65);padding:6px 14px;border-radius:999px;
+  }
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px rgba(10,186,181,.75)}
+  h1{font-size:clamp(34px,4.6vw,56px);line-height:1.22;letter-spacing:-.5px;margin:22px 0 18px;font-weight:800;color:#0a3236}
+  h1 em{font-style:normal;background:linear-gradient(135deg,#078d8a,#0abab5);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:17px;color:#355f63;max-width:560px}
+  .hero-cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+  .hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+  .tag{
+    font-size:13.5px;color:#2c5d60;padding:7px 14px;border-radius:999px;
+    border:1px solid var(--line);background:rgba(255,255,255,.7);
+  }
+  .tag b{color:var(--accent-2);font-weight:600;margin-right:6px}
+
+  /* 首屏右侧装饰卡 */
+  .hero-art{position:relative;min-height:380px}
+  .glow{position:absolute;inset:12% 8%;border-radius:50%;background:radial-gradient(circle,rgba(10,186,181,.32),transparent 65%);filter:blur(30px)}
+  .panel{
+    position:relative;border:1px solid rgba(255,255,255,.9);border-radius:26px;
+    background:linear-gradient(160deg,#ffffff,#eefaf9);
+    padding:26px;box-shadow:0 30px 60px -30px rgba(7,90,90,.35);
+  }
+  .panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+  .panel-head span{font-size:12.5px;letter-spacing:.18em;color:var(--muted)}
+  .dot-row{display:flex;gap:6px}
+  .dot-row i{width:8px;height:8px;border-radius:50%;background:rgba(13,90,92,.22)}
+  .dot-row i:first-child{background:var(--accent)}
+  .feature{
+    display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:16px;
+    background:#fff;border:1px solid var(--line);margin-bottom:12px;
+  }
+  .feature:last-child{margin-bottom:0}
+  .feature .ic{
+    width:42px;height:42px;flex:0 0 auto;border-radius:12px;display:grid;place-items:center;
+    background:rgba(10,186,181,.12);border:1px solid rgba(10,186,181,.3);
+  }
+  .feature b{display:block;font-size:15.5px}
+  .feature p{font-size:13.5px;color:var(--muted);line-height:1.55;margin-top:2px}
+
+  /* 通用区块 */
+  section{padding:84px 0}
+  .sec-head{margin-bottom:40px;max-width:680px}
+  .sec-kicker{font-size:13px;letter-spacing:.2em;color:var(--accent-2);font-weight:600;margin-bottom:10px}
+  h2{font-size:clamp(26px,3vw,36px);line-height:1.3;font-weight:800;letter-spacing:-.3px;color:#0a3236}
+  .sec-head p{color:var(--muted);margin-top:12px;font-size:15.5px}
+
+  /* 关于我们 */
+  .about{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+  .about-copy p{color:#2c565a;font-size:16px;margin-bottom:16px}
+  .about-copy p:last-child{margin-bottom:0}
+  .about-copy strong{color:#0a3236}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .fact{
+    padding:20px;border-radius:var(--radius);border:1px solid var(--line);
+    background:#fff;box-shadow:0 14px 34px -26px rgba(7,90,90,.45);
+  }
+  .fact b{display:block;font-size:16.5px;margin-bottom:6px}
+  .fact b i{font-style:normal;color:var(--accent);margin-right:8px}
+  .fact span{font-size:13.5px;color:var(--muted);line-height:1.6}
+
+  /* 主营产品 */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{
+    position:relative;padding:30px 26px;border-radius:20px;border:1px solid var(--line);
+    background:#fff;
+    transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--accent),transparent 70%);opacity:.9;
+  }
+  .card:hover{transform:translateY(-4px);border-color:rgba(10,186,181,.5);box-shadow:0 24px 50px -28px rgba(10,186,181,.5)}
+  .card .no{font-size:12px;letter-spacing:.2em;color:var(--muted)}
+  .card h3{font-size:21px;margin:14px 0 10px;font-weight:700}
+  .card p{color:var(--muted);font-size:14.5px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .chip{font-size:12.5px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:#2c5d60;background:#eefaf9}
+
+  /* 为什么选蜀港 */
+  .why{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .why-item{
+    display:flex;gap:18px;padding:24px;border-radius:18px;
+    border:1px solid var(--line);background:rgba(255,255,255,.72);
+  }
+  .why-item .num{
+    font-size:28px;font-weight:800;line-height:1;color:var(--accent);
+    font-variant-numeric:tabular-nums;min-width:44px;
+  }
+  .why-item b{display:block;font-size:17px;margin-bottom:6px}
+  .why-item p{font-size:14px;color:var(--muted)}
+
+  /* 联系我们 */
+  .contact-wrap{
+    border-radius:24px;border:1px solid var(--line);overflow:hidden;
+    background:linear-gradient(150deg,#d3f1ee,#ffffff 48%);
+    display:grid;grid-template-columns:1.05fr .95fr;
+  }
+  .contact-left{padding:44px 40px}
+  .contact-left h2{margin-bottom:12px}
+  .contact-left p{color:#2c565a;font-size:15px}
+  .contact-list{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+  .contact-item{display:flex;align-items:center;gap:14px;font-size:15px}
+  .contact-item .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(10,186,181,.12);border:1px solid rgba(10,186,181,.3);flex:0 0 auto}
+  .contact-item small{display:block;color:var(--muted);font-size:12px;letter-spacing:.1em}
+  .contact-item b{font-weight:600}
+  .contact-right{
+    padding:44px 40px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;
+    border-left:1px solid var(--line);background:rgba(255,255,255,.55);text-align:center;
+  }
+  .qr-box{
+    width:168px;height:168px;border-radius:18px;border:1.5px dashed rgba(13,90,92,.4);
+    display:grid;place-items:center;color:var(--muted);font-size:13px;line-height:1.5;
+    background:rgba(255,255,255,.7);
+  }
+  .contact-right p{font-size:13.5px;color:var(--muted);max-width:240px}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13.5px}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot .brand b{font-size:15px}
+  .foot .brand .mark{width:30px;height:30px}
+
+  /* 滚动出现 */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  /* 响应式 */
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero-art{min-height:0}
+    .about{grid-template-columns:1fr;gap:32px}
+    .cards{grid-template-columns:1fr}
+    .contact-wrap{grid-template-columns:1fr}
+    .contact-right{border-left:0;border-top:1px solid var(--line)}
+  }
+  @media (max-width:720px){
+    .menu{position:absolute;top:68px;left:12px;right:12px;flex-direction:column;align-items:stretch;gap:4px;
+      background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;display:none;box-shadow:0 18px 40px -24px rgba(7,90,90,.5)}
+    .menu.open{display:flex;flex-direction:column}
+    .menu a{padding:12px 14px;border-radius:10px}
+    .menu .btn{margin-top:6px}
+    .burger{display:flex}
+    .hero{padding:118px 0 56px}
+    .why{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr 1fr}
+    section{padding:60px 0}
+    .contact-left,.contact-right{padding:30px 22px}
+  }
+  @media (max-width:400px){.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="上海蜀港机电设备有限公司 首页">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#81d8d0"/><stop offset="1" stop-color="#0abab5"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="36" height="36" rx="10" fill="#e6f7f5" stroke="rgba(10,186,181,.55)" stroke-width="1.2"/>
+        <path d="M11 25c0-4 3.4-6 6.6-6H21V14h8v8.5c0 3-2.4 5.5-5.5 5.5H13.4A2.4 2.4 0 0 1 11 25.6V25z" fill="url(#g1)"/>
+        <circle cx="27.5" cy="27.5" r="2.4" fill="#ffffff" stroke="#08878a" stroke-width="1.2"/>
+      </svg>
+      <span><b>上海蜀港机电</b><small>SHUGANG M&amp;E</small></span>
+    </a>
+
+    <nav class="menu" id="menu">
+      <a href="#about">关于我们</a>
+      <a href="#products">主营产品</a>
+      <a href="#why">为什么选蜀港</a>
+      <a href="#contact">联系我们</a>
+      <a href="#contact" class="btn btn-primary">获取联系方式</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i>汽车涂胶设备 · 整机及零部件 · TSK 品牌备件</span>
+      <h1>专注汽车涂胶设备<br>从<em>整机</em>到每一件<em>零部件</em></h1>
+      <p class="lead">上海蜀港机电设备有限公司，提供汽车涂胶（点胶）设备整机及全部零部件，同时经营 TSK 品牌备件，为涂胶设备用户提供整机、零部件与备件供应。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#products">查看主营产品</a>
+        <a class="btn btn-ghost" href="#contact">联系我们</a>
+      </div>
+      <div class="hero-tags">
+        <span class="tag"><b>01</b>整机 + 零部件全覆盖</span>
+        <span class="tag"><b>02</b>委外加工 · 回厂自行组装</span>
+        <span class="tag"><b>03</b>TSK 品牌备件供应</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="panel">
+        <div class="panel-head">
+          <span>主营业务</span>
+          <div class="dot-row"><i></i><i></i><i></i></div>
+        </div>
+        <div class="feature">
+          <div class="ic">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#08878a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6"/><path d="M8 21h8"/><path d="M10 17h4v4h-4z"/><path d="M7 9h10l-1.5 6h-7z"/><path d="M12 3c-2 0-3 1.4-3 3"/></svg>
+          </div>
+          <div><b>涂胶设备整机</b><p>汽车涂胶 / 点胶设备整机</p></div>
+        </div>
+        <div class="feature">
+          <div class="ic">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#08878a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+          </div>
+          <div><b>涂胶设备零部件</b><p>覆盖整机的全部零部件</p></div>
+        </div>
+        <div class="feature">
+          <div class="ic">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#08878a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg>
+          </div>
+          <div><b>TSK 品牌备件</b><p>常用备件供应，进销存销售</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关于我们 ===== -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">ABOUT US</div>
+      <h2>关于蜀港</h2>
+      <p>一家专注汽车涂胶设备的公司——整机、零部件、备件，一条线配齐。</p>
+    </div>
+    <div class="about">
+      <div class="about-copy reveal">
+        <p>上海蜀港机电设备有限公司主营<strong>汽车涂胶（点胶）设备</strong>，覆盖整机及全部零部件。</p>
+        <p>我们采用「零件委外加工 → 回厂自行组装」的生产模式：关键零件委外加工，回到厂内自行组装，组装环节自己把关。</p>
+        <p>同时，我们经营 <strong>TSK 品牌备件</strong>的进销存销售，为已有涂胶设备提供备件支持。从整机到一颗零部件，都能在蜀港对上号。</p>
+      </div>
+      <div class="facts">
+        <div class="fact reveal"><b><i>◆</i>整机供应</b><span>汽车涂胶（点胶）设备整机</span></div>
+        <div class="fact reveal"><b><i>◆</i>零部件配套</b><span>覆盖整机的全部零部件</span></div>
+        <div class="fact reveal"><b><i>◆</i>自行组装</b><span>零件委外加工，回厂自行组装</span></div>
+        <div class="fact reveal"><b><i>◆</i>TSK 备件</b><span>TSK 品牌备件进销存销售</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 主营产品 ===== -->
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">PRODUCTS</div>
+      <h2>主营产品</h2>
+      <p>围绕汽车涂胶设备，提供整机、零部件与 TSK 品牌备件。</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="no">01 / MACHINE</div>
+        <h3>涂胶设备整机</h3>
+        <p>汽车涂胶 / 点胶设备整机供应，围绕客户涂胶工艺需求对接。</p>
+        <div class="chips"><span class="chip">涂胶设备</span><span class="chip">点胶设备</span><span class="chip">整机</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="no">02 / PARTS</div>
+        <h3>涂胶设备零部件</h3>
+        <p>覆盖整机的全部零部件，满足装配、更换与配套需求。</p>
+        <div class="chips"><span class="chip">机加工件</span><span class="chip">气动件</span><span class="chip">电气件</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="no">03 / SPARE PARTS</div>
+        <h3>TSK 品牌备件</h3>
+        <p>TSK 品牌备件进销存销售，为设备日常维护提供备件支持。</p>
+        <div class="chips"><span class="chip">TSK</span><span class="chip">备件</span><span class="chip">备件供应</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 为什么选蜀港 ===== -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">WHY US</div>
+      <h2>为什么选蜀港</h2>
+      <p>只做一件事：把汽车涂胶设备的整机、零部件和备件做扎实。</p>
+    </div>
+    <div class="why">
+      <div class="why-item reveal">
+        <div class="num">01</div>
+        <div><b>整机与零部件全覆盖</b><p>从整机到全部零部件一站对接，不用为了一颗件再找第二家。</p></div>
+      </div>
+      <div class="why-item reveal">
+        <div class="num">02</div>
+        <div><b>零件委外加工 · 回厂自行组装</b><p>零件委外加工，回厂自行组装，组装环节质量自己把关。</p></div>
+      </div>
+      <div class="why-item reveal">
+        <div class="num">03</div>
+        <div><b>整机之外还有 TSK 备件</b><p>经营 TSK 品牌备件，设备用起来之后的备件需求也接得住。</p></div>
+      </div>
+      <div class="why-item reveal">
+        <div class="num">04</div>
+        <div><b>专注汽车涂胶设备</b><p>只做汽车涂胶/点胶设备这一件事，更懂这套设备。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系我们 ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-wrap reveal">
+      <div class="contact-left">
+        <div class="sec-kicker">CONTACT</div>
+        <h2>联系我们</h2>
+        <p>有涂胶设备整机、零部件或 TSK 备件的需求，欢迎联系蜀港。</p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#08878a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
+            <div><small>电话</small><b>待填写</b></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#08878a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+            <div><small>邮箱</small><b>gry13127641343@126.com</b></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#08878a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><small>地址</small><b>上海市松江区沈砖公路3061号</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <div class="qr-box">微信 / 企业微信二维码<br>（待补充）</div>
+        <p>电话与微信二维码待补充，欢迎先通过邮箱联系。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#e6f7f5" stroke="rgba(10,186,181,.55)" stroke-width="1.2"/><path d="M11 25c0-4 3.4-6 6.6-6H21V14h8v8.5c0 3-2.4 5.5-5.5 5.5H13.4A2.4 2.4 0 0 1 11 25.6V25z" fill="#0abab5"/><circle cx="27.5" cy="27.5" r="2.4" fill="#ffffff" stroke="#08878a" stroke-width="1.2"/></svg>
+      <span><b>上海蜀港机电设备有限公司</b></span>
+    </a>
+    <span>© 2026 上海蜀港机电设备有限公司 · 汽车涂胶设备整机及零部件 · TSK 品牌备件</span>
+  </div>
+</footer>
+
+<script>
+  // 滚动后导航加底线
+  const header = document.querySelector('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // 手机端菜单
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('menu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false');
+  }));
+
+  // 滚动出现动画
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // 导航高亮
+  const links = [...document.querySelectorAll('.menu a[href^="#"]')].filter(a => !a.classList.contains('btn'));
+  const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+      }
+    });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  secs.forEach(s => spy.observe(s));
+</script>
+</body>
+</html>
